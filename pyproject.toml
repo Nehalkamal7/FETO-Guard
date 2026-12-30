@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feto-guard"
+version = "1.0.0"
+description = "Bilingual (Arabic/English) AI safety firewall in pure Python detecting prompt injections, jailbreaks, secrets, and MENA/global PII with redaction."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Nehal Kamal" }]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+feto-guard = "feto_guard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["feto_guard*"]
